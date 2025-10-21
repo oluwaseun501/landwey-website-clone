@@ -1,0 +1,367 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+   
+   font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;    margin-left: 100px;
+
+  background-color: black;
+  color: white;
+  
+}
+main {
+    /* margin-left: 150px;
+    margin-right: 150px; */
+}
+nav{
+    margin-right: 100px;
+    height: 160px;
+
+}
+nav img {
+width: 130px;
+margin-top: 20px;
+
+}
+nav .menu_tab {
+    display: flex;
+    gap: 35px;
+    font-size: 20px;
+    margin-left: 1050px;
+    font-weight: 550;
+    margin-top: -100px;
+    
+}
+nav .menu_tab div   {
+    max-width: 200px;
+}
+nav .menu_tab p a {
+    color: white;
+    text-decoration: none;
+
+}
+.dropdown .dropdown_text {
+    display: none;
+}
+.dropdown:hover .dropdown_text {
+    display: block;
+
+}
+
+/* fixed */
+.fixed {
+    position: fixed;
+    bottom: 100px;
+    left: 30px;
+
+}
+.fixed span img {
+    width: 18px;
+    background-color: white;
+    color: black;
+    padding: 8px;
+    border-radius: 50%;
+
+}
+.fixed span img:focus {
+    display: none;
+}
+.fixed input {
+width: 400px;
+height: 60px;
+border-radius: 10px;
+
+}
+.fixed input::placeholder {
+    padding: 10px;
+    font-size: 18px;
+}
+.fixed img {
+    color: white;
+}
+
+/* header */
+header {
+    text-align: center;
+    justify-content: center;
+}
+header h1 {
+    font-size: 130px;
+    font-weight: 900;
+    margin-top: 300px;
+
+}
+
+/* section */
+section {
+    margin-left: 100px;
+    margin-right: 100px;
+    margin-top: 500px;
+}
+
+.first_section {
+    display: flex;
+    justify-content: space-between;
+}
+.first_section .sub_text h2 {
+    font-size: 43px;
+    font-weight: 900;
+}
+.first_section .sub_text p {
+    max-width: 700px;
+    font-size: 20px;
+    color: rgb(128, 126, 126);
+}
+
+.second_section {
+    margin-top: 200px;
+    width: 100%;
+    height: 270px;
+    background-color: white;
+    color: black;
+    text-align: center;
+    justify-content: center;
+}
+.second_section h2 {
+    padding-top: 70px;
+    font-size: 45px;
+    font-weight: 800;
+}
+.second_section p {
+    margin-top: -20px;
+    font-size: 30px;
+    color: rgb(46, 46, 46);
+    padding: 30px;
+
+}
+.third_section {
+    /* justify-content: center; */
+    text-align: center;
+    margin-top: 100px;
+}
+
+.third_section img {
+    width: 200px;
+}
+.third_section h2 {
+    padding-top: 30px;
+    font-size: 55px;
+    font-weight: 700;
+}
+.third_section p {
+    margin-top: 10px;
+    font-size: 20px;
+    font-weight: 550;
+}
+
+/* sub section */
+
+.sub_section {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    margin-top: 100px;
+}
+.sub_section div {
+    max-width: 500px;
+    margin-right: 100px;
+    margin-left: -100px;
+
+}
+
+.sub_section h2 {
+    font-size: 30px;
+    font-weight: 600;
+}
+.sub_section h1 {
+    font-size: 90px;
+    color: rgb(130, 126, 126);
+    margin-top: 20px;
+}
+.sub_section p {
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+/* fourth section */
+
+.fourth_section {
+    text-align: center;
+    margin-top: 100px;
+    /* justify-content: center; */
+
+}
+.fourth_section h2 {
+    font-size: 45px;
+    font-weight: 800;
+}
+.fourth_section p {
+    font-size: 23px;
+    max-width: 1000px;
+    margin-top: 20px;
+    padding-left: 280px;
+}
+.sub_fourth_section {
+     text-align: center;
+    margin-top: 100px;
+}
+.sub_fourth_section h2 {
+  font-size: 45px;
+    font-weight: 800;
+}
+.sub_fourth_section p {
+    font-size: 23px;
+    max-width: 1000px;
+    margin-top: 20px;
+    padding-left: 280px;
+}
+
+.fifth_section {
+    display: flex;
+    gap: 50px;
+    margin-top: 80px;
+    text-align: center;
+
+}
+.section_pics img {
+width: 120px;
+
+}
+.section_pics h2 {
+    margin-top: 10px;
+}
+.section_pics p {
+    font-size: 18px;
+    margin-top: 10px;
+    line-height: 25px;
+}
+/* sixth section  */
+
+.sixth_section {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+    text-align: center;
+}
+.sixth_section div {
+    max-width: 450px;
+}
+.sixth_section div img {
+    width: 120px;
+}
+.sixth_section div h2 {
+    margin-top: 20px;
+}
+.sixth_section div p {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+/* seventh section  */
+
+.seventh_section {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 150px;
+    align-items: center;
+    /* margin-bottom: 300px; */
+}
+.seventh_section div iframe {
+    width: 1000px;
+    height: 550px;
+}
+.seventh_section .text {
+    max-width: 400px;
+}
+.seventh_section .text h2 {
+    font-size: 45px;
+    font-weight: 800;
+}
+.seventh_section .text p {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+/* section 8 and 9 */
+.section_8 {
+    margin-top: 120px;
+    text-align: center;
+
+}
+.section_8 h2 {
+    font-size: 40px;
+    font-weight: 700;
+}
+.section_8 p {
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+.section_9 {
+    display: flex;
+    gap:220px;
+    margin-top: 50px;
+    justify-content: center;
+}
+.section_9 img {
+    width: 200px;
+}
+
+/* section 10 */
+.section_10 {
+    margin-top:120px;
+    align-items: center;
+    justify-content: center;
+}
+
+.section_10 h2 {
+text-align: center;
+font-size: 48px;
+font-weight: 700;
+}
+
+.section_10pics {
+    margin-top: 100px;
+    display: flex;
+    gap: 120px;
+    align-items: center;
+    justify-content: center;
+    margin-left: -30px;
+}
+.section_10pics img {
+    width: 300px;
+}
+
+/* footer */
+
+footer {
+    margin-top: 220px;
+    font-size: 17px;
+    color: grey;
+    margin-left: 100px;
+    margin-right: 100px;
+    padding-bottom: 200px;
+}
+
+.footer_section {
+    margin-top: 50px;
+    display: flex;
+    gap: 130px;
+}
+.footer_section div ul {
+    line-height: 35px;
+    letter-spacing: 0.5px;
+    list-style: none;
+    max-width: 300px;
+}
+.footer_section div ul .footer_head {
+    font-size: 25px;
+    font-weight: 700;
+    color: #dadada;
+    padding-bottom: 20px;
+
+}
+
